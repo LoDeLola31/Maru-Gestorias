@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>María Eugenia Pereira - Gestoría Integral</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>MARÍA EUGENIA PEREIRA</h1>
+    <p>Gestoría Integral</p>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Nuestros Servicios</h2>
+
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="card-content">
+          <h3>M.T.O.P</h3>
+          <ul>
+            <li>Renovaciones</li>
+            <li>Altas de Empresa</li>
+            <li>Altas de Vehículos</li>
+            <li>Multas</li>
+            <li>Convenios</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="card-content">
+          <h3>I.M.M</h3>
+          <ul>
+            <li>Transferencias</li>
+            <li>Empadronamientos</li>
+            <li>Rempadronamientos</li>
+            <li>RUNAEV - Creación de Usuario y Trámites Varios</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="card-content">
+          <h3>RUPE</h3>
+          <ul>
+            <li>Ingresos de Empresa y Habilitación de Vehículos</li>
+            <li>Regulación Alimenticia</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="card-content">
+          <h3>Registros Notariales</h3>
+          <ul>
+            <li>Ingreso de Documento, Retiro y Levantamiento de Observaciones</li>
+            <li>Legalizaciones y/o Apostilla</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="card-content">
+          <h3>Juzgados</h3>
+          <ul>
+            <li>Presentación y Retiro de Oficios</li>
+            <li>Gestiones de Expedientes</li>
+            <li>Presentación de Escritos y Documentos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="contact-section fade-in">
+    <div class="container">
+      <h2 class="section-title">Contacto</h2>
+
+      <div class="contact-info">
+        <p>📞 <strong>Teléfono:</strong> 097 846 657</p>
+        <p>✉️ <strong>Correo:</strong> marupe25@hotmail.com</p>
+      </div>
+
+      <form id="contact-form" action="https://formspree.io/f/mvgwllpq" method="POST" class="contact-form">
+        <div class="form-group">
+          <label for="name">Nombre:</label>
+          <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="_replyto" placeholder="Tu correo" required />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Mensaje:</label>
+          <textarea id="message" name="message" placeholder="Escribe tu mensaje aquí..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-send">Enviar mensaje</button>
+        <p id="form-status"></p>
+      </form>
+
+      <a class="btn-whatsapp" href="https://wa.me/59897846657" target="_blank">💬 Enviar mensaje por WhatsApp</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 María Eugenia Pereira - Gestoría Integral. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
